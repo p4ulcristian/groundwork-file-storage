@@ -17,7 +17,7 @@
   ;; a reference what it does on delete, update and when checked; migrate! takes
   ;; {:tables :extensions :functions :views}; run-after-commit!, for delete-file-after-commit!;
   ;; run-in-transaction! takes the caller's :log, where an after-commit failure is written
-  io.github.p4ulcristian/groundwork-postgres  {:git/tag "v0.5.8" :git/sha "f867b9f"}
+  io.github.p4ulcristian/groundwork-postgres  {:git/tag "v0.6.0" :git/sha "1e6e399"}
   ;; the upload's answer, JSON by the shaper the app makes and hands in
   io.github.p4ulcristian/groundwork-shaped-json    {:git/tag "v0.2.3" :git/sha "bf24c63"}
   ;; the app's log, handed in
