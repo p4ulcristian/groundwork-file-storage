@@ -10,7 +10,7 @@ server, each file checked by its bytes before it is stored; a file on disk
 is streamed to the bucket, never held whole.
 
 ```clojure
-io.github.p4ulcristian/groundwork-file-storage {:git/tag "v0.2.9" :git/sha "64e6e97"}
+io.github.p4ulcristian/groundwork-file-storage {:git/tag "v0.2.10" :git/sha "7996052"}
 ```
 
 Needs [groundwork-postgres](https://github.com/p4ulcristian/groundwork-postgres) (the files tables),
